@@ -47,7 +47,17 @@ Le bilan affiche la **vitesse utile** : la vitesse multipliée par la part de r�
 - **Coller un texte** convient à un article ou à un cours.
 - **Avec une IA** écrit un programme sur un sujet, ou ajoute mots clés et questions à ton texte.
 
-Sans IA, Fluo choisit lui-même les mots clés et fabrique les questions.
+Sans IA, Fluo choisit lui-même les mots clés et fabrique les questions :
+
+| Question | Quand elle apparaît |
+|---|---|
+| Quel mot va avec cette définition ? | Le passage contient une phrase comme « Un volcan est une… » (français, anglais, allemand, espagnol) |
+| Quel nombre manque ? | Le passage contient une année ou un nombre |
+| Quel mot manque ? | Un mot clé peut être caché dans sa phrase |
+| Quelle phrase as-tu lue ? | D'autres passages fournissent des phrases pièges |
+| Qu'est-ce qui vient en premier ? | Le passage compte au moins quatre phrases |
+
+Fluo les essaie dans cet ordre. Il repère des formes et des mots, il ne comprend pas le texte.
 
 ## Apprendre des mots
 
@@ -60,9 +70,18 @@ Un mot est appris au niveau 4. Les rappels s'éloignent ensuite : 1, 3, 7, 21, p
 
 **Thèmes** limite la série à un lot ou à un niveau. **Mes mots** permet de chercher un mot, de le marquer comme connu ou de le recommencer.
 
+## Consulter le dictionnaire
+
+Sur l'accueil, choisis **Dictionnaire** :
+
+- écris un mot dans n'importe laquelle des huit langues, avec ou sans accents ;
+- touche un résultat pour ouvrir sa fiche : traduction, exemple, autres langues, correction ;
+- **Mot du jour** propose un mot différent selon la date ;
+- **Ajouter un mot** en crée un, avec au moins deux langues.
+
 ### Agrandir le dictionnaire
 
-Fluo fournit 300 sens. Pour en ajouter, ouvre **Dictionnaires** :
+Fluo fournit 300 sens. Pour en ajouter beaucoup, touche **Agrandir le dictionnaire** :
 
 1. **Copier la consigne** et la coller dans une IA, qui répond « prêt » ;
 2. demander `lot 1`, puis `lot 2`, et ainsi de suite ;

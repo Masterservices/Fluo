@@ -24,7 +24,7 @@ Chaque module commence par un commentaire `/* ===== NOM =====`. Chercher ce text
 | `JEUX` | Avion, Ombre et Saute-lune, dessinés sur un canvas |
 | `MUSIQUE` | Musique calée sur les mots |
 | `LECTURE` | Défilement : vague, guide, écho et libre |
-| `APPLICATION, 1` à `5` | Réglages et voix ; bibliothèque ; séance ; vocabulaire ; ajout, progrès et démarrage |
+| `APPLICATION, 1` à `6` | Réglages et voix ; bibliothèque ; accueil et séance ; vocabulaire ; fiche et recherche du dictionnaire ; ajout, progrès et démarrage |
 
 `Perseo`, `Carnet`, `Kit` et `Son` sont enregistrés par `Sinus.module`. Les modules suivants sont des constantes dans un même bloc : leur ordre dans le fichier compte.
 

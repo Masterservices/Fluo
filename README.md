@@ -4,9 +4,9 @@ Fluo fait lire plus vite et apprendre du vocabulaire. Le mot du moment s'affiche
 
 L'application et les traductions existent en huit langues : français, anglais, allemand, espagnol, russe, arabe, chinois et japonais.
 
-| Accueil | Lecture | Vocabulaire | Bibliothèque |
+| Accueil | Lecture | Vocabulaire | Bibliothèque | Dictionnaire |
 |---|---|---|---|
-| ![Accueil](docs/captures/accueil.png) | ![Lecture en vague](docs/captures/lecture.png) | ![Mots nouveaux](docs/captures/mots.png) | ![Bibliothèque](docs/captures/bibliotheque.png) |
+|---|---|---|---|---|
 
 ## Lancer Fluo
 
@@ -30,6 +30,8 @@ python3 -m http.server 8000
 
 **Apprendre**
 - 300 sens fournis dans les huit langues, avec phrases d'exemple.
+- Dictionnaire sur l'accueil : recherche dans les huit langues, fiche de chaque mot, mot du jour.
+- Objectif du jour et calendrier des jours d'activité.
 - Rappels espacés, de 1 à 60 jours.
 - Dictionnaires à compléter avec une IA ou un fichier. Le plan prévoit 10 000 sens.
 
